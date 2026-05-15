@@ -3,6 +3,7 @@ from flask_cors import CORS
 from database import get_db, init_db
 import os
 
+
 app = Flask(__name__)
 init_db()
 CORS(app)
