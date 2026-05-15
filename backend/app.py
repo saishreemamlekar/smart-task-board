@@ -1,7 +1,7 @@
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 from database import get_db, init_db
-input os
+import os
 
 app = Flask(__name__)
 init_db()
